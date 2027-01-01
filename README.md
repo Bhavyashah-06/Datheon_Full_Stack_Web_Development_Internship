@@ -1,61 +1,74 @@
-Datheon Full Stack Web Development Internship
+# Datheon Full Stack Web Development Internship
 
-This repository contains my project work and submissions for the Datheon Full Stack Web Development Internship.
+Project submissions for the Datheon Full Stack Web Development Internship.
 
-About Me
+## About
 
-Name: Bhavya Shah
+**Bhavya Shah**  
+GitHub: [Bhavyashah-06](https://github.com/Bhavyashah-06)  
+LinkedIn: [Bhavya Shah](https://www.linkedin.com/in/bhavya-shah2006/)
 
-GitHub: "Bhavyashah-06" (https://github.com/Bhavyashah-06)
+## Internship tasks
 
-LinkedIn: "Bhavya Shah" (https://www.linkedin.com/in/bhavya-shah2006/)
+| Task | Project | Status |
+|---|---|---|
+| Task 1 | Personal Developer Portfolio | Existing submission |
+| Task 2 | TaskFlow — Dynamic Task Manager | Implementation added; validation and deployment pending |
 
-Internship Tasks
+## Repository structure
 
-Task| Project| Status
-Task 1| Personal Developer Portfolio| Completed
-Task 2| To be documented| In Progress
-
-Repository Structure
-
-Datheon_Full_Stack_Web_Development_Internship/
-│
+```text
+.
 ├── README.md
-│
-├── Task-1/
-│ ├── README.md
-│ ├── index.html
-│ ├── style.css
-│ ├── script.js
-│ ├── robots.txt
-│ └── images/
-│
-└── Task-2/
+├── Task-1-Developer-Portfolio/
+│   ├── README.md
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
+│   ├── robots.txt
+│   └── images/
+└── Task-2-Task-Manager/
+    ├── README.md
+    ├── index.html
+    ├── styles.css
+    └── app.js
+```
 
-Technologies
+## Task 1 — Personal Developer Portfolio
+
+A responsive personal portfolio showcasing introduction, technical skills, projects and contact information. See [Task 1](./Task-1-Developer-Portfolio/).
+
+## Task 2 — TaskFlow Task Manager
+
+A responsive browser-based task manager built with HTML, CSS and vanilla JavaScript.
+
+Features include:
+- Create, edit, complete, reopen and delete tasks
+- Personal, Study, Work and Project categories
+- Priority labels and due-date tracking
+- Search, filters and sorting
+- Dashboard statistics and completion progress
+- Upcoming deadlines
+- Light and dark themes
+- CSV and JSON export
+- Browser localStorage persistence
+- Optional browser reminders while the page is open
+
+See [Task 2 documentation](./Task-2-Task-Manager/README.md).
+
+## Technologies
 
 - HTML5
 - CSS3
 - JavaScript
+- Browser Web APIs (localStorage, Notifications API)
 - Git and GitHub
-- Netlify
+- GitHub Actions
 
-Task 1 – Personal Developer Portfolio
+## Running Task 2 locally
 
-A responsive personal portfolio showcasing my introduction, technical skills, projects, and contact information.
+Open `Task-2-Task-Manager/index.html` in a modern browser, or use the VS Code Live Server extension. No package installation or build step is required.
 
-Features:
+## Acknowledgement
 
-- Responsive layout
-- Dark and light theme
-- Interactive project details
-- Mobile navigation
-- Keyboard accessibility
-
-See the "Task 1 README" (Task-1/README.md) for details.
-
-Acknowledgement
-
-This repository is maintained as part of the Datheon Full Stack Web Development Internship.
-
-Author: Bhavya Shah
+Maintained as part of the Datheon Full Stack Web Development Internship.
