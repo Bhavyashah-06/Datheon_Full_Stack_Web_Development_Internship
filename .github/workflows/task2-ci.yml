@@ -1,0 +1,35 @@
+name: Task 2 - Validate
+
+on:
+  push:
+    branches: [main, feature/task-2-task-manager]
+    paths:
+      - "Task-2-Task-Manager/**"
+      - ".github/workflows/task2-ci.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "Task-2-Task-Manager/**"
+      - ".github/workflows/task2-ci.yml"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Check JavaScript syntax
+        run: node --check Task-2-Task-Manager/app.js
+
+      - name: Verify required project files
+        run: |
+          test -s Task-2-Task-Manager/index.html
+          test -s Task-2-Task-Manager/styles.css
+          test -s Task-2-Task-Manager/app.js
+          test -s Task-2-Task-Manager/README.md
