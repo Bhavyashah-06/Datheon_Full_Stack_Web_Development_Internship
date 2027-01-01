@@ -61,6 +61,23 @@ Browser reminders require notification permission and this page to remain open. 
 
 The interface includes labelled form controls, keyboard-operable buttons, focus styles, a live task-list region and reduced-motion support. Use a recent version of Chrome, Edge, Firefox or Safari.
 
+
+## Automated validation
+
+GitHub Actions checks the JavaScript syntax and confirms that the required Task 2 files exist. See the repository's **Actions** tab for the run result.
+
+## Deploy with GitHub Pages
+
+The repository includes a GitHub Actions deployment workflow for this folder.
+
+1. Merge the Task 2 pull request into `main` after reviewing it.
+2. Open **Settings → Pages** in the repository.
+3. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+4. Open **Actions** and run **Deploy Task 2 to GitHub Pages** (or push a later Task 2 change to `main`).
+5. When the deployment workflow succeeds, open the published URL shown in the workflow's `github-pages` environment.
+
+The public URL is not active until the changes are merged and GitHub Pages is enabled.
+
 ## Author
 
 **Bhavya Shah**  
